@@ -4,4 +4,4 @@ A collection of recipes. Each recipe is a separate Markdown file in the `recipes
 
 ## Recipes
 
-- (no recipes yet)
+- [Macaroni with Minced Meat](recipes/macaroni-with-minced-meat.md)
